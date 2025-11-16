@@ -1,0 +1,69 @@
+/* GLOBAL STYLES */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100dvh;
+    line-height: 1.5s;
+    background-color: #D6F4ED;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+/* NAVBAR */
+.navbar {
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    position: fixed;
+    verflow: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 5rem;
+    z-index: 1;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    margin-left: -5%;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    letter-spacing: 0.1rem;
+    color: #D6F4ED;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #473472;
+}
+
+.hero{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    color: #D6F4ED;
+    z-index: 1;
+    font-size: 2rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
